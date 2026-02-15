@@ -1,4 +1,4 @@
-package jp._0235.kani.ui.theme
+package jp.a0235.kani.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

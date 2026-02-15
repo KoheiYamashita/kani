@@ -1,4 +1,4 @@
-package jp._0235.kani.service
+package jp.a0235.kani.service
 
 import android.Manifest
 import android.app.Notification
@@ -42,15 +42,15 @@ import androidx.savedstate.SavedStateRegistry
 import androidx.savedstate.SavedStateRegistryController
 import androidx.savedstate.SavedStateRegistryOwner
 import androidx.savedstate.setViewTreeSavedStateRegistryOwner
-import jp._0235.kani.KaniApp
-import jp._0235.kani.MainActivity
-import jp._0235.kani.R
-import jp._0235.kani.speech.SpeechRecognizerManager
-import jp._0235.kani.speech.SpeechResult
-import jp._0235.kani.speech.TextToSpeechManager
-import jp._0235.kani.ui.chat.ChatScreen
-import jp._0235.kani.ui.chat.ChatViewModel
-import jp._0235.kani.ui.theme.KaniTheme
+import jp.a0235.kani.KaniApp
+import jp.a0235.kani.MainActivity
+import jp.a0235.kani.R
+import jp.a0235.kani.speech.SpeechRecognizerManager
+import jp.a0235.kani.speech.SpeechResult
+import jp.a0235.kani.speech.TextToSpeechManager
+import jp.a0235.kani.ui.chat.ChatScreen
+import jp.a0235.kani.ui.chat.ChatViewModel
+import jp.a0235.kani.ui.theme.KaniTheme
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -243,7 +243,7 @@ class OverlayService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedStat
                             interactionSource = remember { MutableInteractionSource() },
                         ) { /* consume clicks on the card */ },
                     shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp),
-                    color = jp._0235.kani.ui.theme.KaniSurface,
+                    color = jp.a0235.kani.ui.theme.KaniSurface,
                 ) {
                     ChatScreen(
                         state = state,

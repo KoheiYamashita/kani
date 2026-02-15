@@ -1,4 +1,4 @@
-package jp._0235.kani.data.remote
+package jp.a0235.kani.data.remote
 
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow

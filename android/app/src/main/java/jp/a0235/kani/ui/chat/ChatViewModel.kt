@@ -1,9 +1,9 @@
-package jp._0235.kani.ui.chat
+package jp.a0235.kani.ui.chat
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import jp._0235.kani.data.repository.ChatRepository
-import jp._0235.kani.data.repository.ChatUpdate
+import jp.a0235.kani.data.repository.ChatRepository
+import jp.a0235.kani.data.repository.ChatUpdate
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

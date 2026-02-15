@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "jp._0235.kani"
+    namespace = "jp.a0235.kani"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "jp._0235.kani"
+        applicationId = "jp.a0235.kani"
         minSdk = 28
         targetSdk = 35
         versionCode = 1

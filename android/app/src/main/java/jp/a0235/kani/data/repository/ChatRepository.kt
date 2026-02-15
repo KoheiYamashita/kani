@@ -1,7 +1,7 @@
-package jp._0235.kani.data.repository
+package jp.a0235.kani.data.repository
 
-import jp._0235.kani.data.remote.KaniApiService
-import jp._0235.kani.data.remote.ServerEvent
+import jp.a0235.kani.data.remote.KaniApiService
+import jp.a0235.kani.data.remote.ServerEvent
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 

@@ -1,4 +1,4 @@
-package jp._0235.kani
+package jp.a0235.kani
 
 import android.app.Application
 import android.app.NotificationChannel

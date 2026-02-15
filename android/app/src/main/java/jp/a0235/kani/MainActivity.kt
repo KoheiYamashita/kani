@@ -1,11 +1,11 @@
-package jp._0235.kani
+package jp.a0235.kani
 
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.provider.Settings
 import androidx.activity.ComponentActivity
-import jp._0235.kani.service.OverlayService
+import jp.a0235.kani.service.OverlayService
 
 class MainActivity : ComponentActivity() {
 

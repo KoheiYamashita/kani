@@ -1,4 +1,4 @@
-package jp._0235.kani.ui.chat
+package jp.a0235.kani.ui.chat
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -40,8 +40,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import jp._0235.kani.ui.theme.KaniBotBubble
-import jp._0235.kani.ui.theme.KaniUserBubble
+import jp.a0235.kani.ui.theme.KaniBotBubble
+import jp.a0235.kani.ui.theme.KaniUserBubble
 
 @Composable
 fun ChatScreen(

@@ -1,4 +1,4 @@
-package jp._0235.kani.speech
+package jp.a0235.kani.speech
 
 import android.content.Context
 import android.speech.tts.TextToSpeech
