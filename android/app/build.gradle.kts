@@ -20,7 +20,7 @@ android {
     signingConfigs {
         create("release") {
             val keystoreFilePath = System.getenv("KEYSTORE_FILE")
-            if (keystoreFilePath != null) {
+            if (keystoreFilePath != null && file(keystoreFilePath).exists()) {
                 storeFile = file(keystoreFilePath)
                 storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
                 keyAlias = System.getenv("KEY_ALIAS") ?: ""
