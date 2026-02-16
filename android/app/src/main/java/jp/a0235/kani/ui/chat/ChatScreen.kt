@@ -52,11 +52,11 @@ fun ChatScreen(
     val listState = rememberLazyListState()
 
     LaunchedEffect(state.messages.size, state.currentStreamingText) {
-        if (state.messages.isNotEmpty() || state.currentStreamingText.isNotEmpty()) {
-            listState.animateScrollToItem(
-                (state.messages.size + if (state.currentStreamingText.isNotEmpty()) 1 else 0)
-                    .coerceAtLeast(0)
-            )
+        val itemCount = state.messages.size +
+            (if (state.currentStreamingText.isNotEmpty()) 1 else 0) +
+            (if (state.isProcessing && state.currentStreamingText.isEmpty()) 1 else 0)
+        if (itemCount > 0) {
+            listState.animateScrollToItem((itemCount - 1).coerceAtLeast(0))
         }
     }
 
